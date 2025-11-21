@@ -1,0 +1,16 @@
+[package]
+name = "builderx-gpui"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+documentation.workspace = true
+homepage.workspace = true
+repository.workspace = true
+description = "gpui adapter implementations for the builderx DSL"
+
+[dependencies]
+builderx-core = { path = "../builderx-core", version = "0.1.0" }
+gpui.workspace = true
+
+[dev-dependencies]
+builderx-macros = { path = "../builderx-macros", version = "0.1.0" }

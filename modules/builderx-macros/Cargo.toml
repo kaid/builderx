@@ -1,0 +1,24 @@
+[package]
+name = "builderx-macros"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+documentation.workspace = true
+homepage.workspace = true
+repository.workspace = true
+description = "A concise builder-pattern UI DSL for Rust"
+
+[features]
+# When enabled, default adapter/traits resolve to `builderx_core` instead of the `builderx` facade.
+core-default = []
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn.workspace = true
+quote.workspace = true
+proc-macro2.workspace = true
+
+[dev-dependencies]
+builderx-core = { path = "../builderx-core", version = "0.1.0" }
